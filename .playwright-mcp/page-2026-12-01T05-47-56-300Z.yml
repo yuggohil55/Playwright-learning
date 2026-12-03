@@ -1,0 +1,41 @@
+- generic [ref=f2e7]:
+  - main [ref=f2e58]:
+    - button "Back" [disabled] [ref=f2e59] [cursor=pointer]
+    - generic [ref=f2e133]:
+      - generic [ref=f2e134]:
+        - img [ref=f2e136] [cursor=pointer]
+        - heading "Sign in" [level=2] [ref=f2e152]
+        - generic [ref=f2e153]:
+          - generic [ref=f2e154]: yogirajsinh.gohil+assetrondev@ajmerainfotech.com
+          - button "Edit" [disabled] [ref=f2e155]
+      - generic [ref=f2e158]:
+        - generic [ref=f2e159]:
+          - generic [ref=f2e160]: Password
+          - generic [ref=f2e162]:
+            - textbox "Password" [disabled] [ref=f2e163]: Test@123
+            - button "Toggle password visibility" [ref=f2e164] [cursor=pointer]
+            - group [aria-hidden]
+        - button "Forgot password?" [disabled] [ref=f2e169]
+      - button "Sign in" [disabled] [ref=f2e172]
+      - generic [ref=f2e174]:
+        - paragraph [ref=f2e175]:
+          - text: By continuing, you agree to Assetron's
+          - link "Terms of Service":
+            - /url: https://assetron.ai/terms-of-service
+          - text: and acknowledge the
+          - link "Privacy Policy.":
+            - /url: https://assetron.ai/privacy
+        - generic [ref=f2e178]:
+          - text: Don't have an account?
+          - button "Sign up" [disabled] [ref=f2e179]
+  - generic [ref=f2e47]:
+    - generic [ref=f2e48]: ©2026 Assetron LLC. All rights reserved.
+    - generic [ref=f2e49]:
+      - link "Terms of Service" [ref=f2e50] [cursor=pointer]:
+        - /url: https://assetron.ai/terms-of-service
+      - generic [aria-hidden] [ref=f2e52]: "|"
+      - link "Privacy Policy" [ref=f2e53] [cursor=pointer]:
+        - /url: https://assetron.ai/privacy
+      - generic [aria-hidden] [ref=f2e55]: "|"
+      - link "Contact Us" [ref=f2e56] [cursor=pointer]:
+        - /url: https://assetron.ai/contact-us

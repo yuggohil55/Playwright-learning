@@ -1,0 +1,36 @@
+- generic [ref=f2e7]:
+  - generic [ref=f2e8]:
+    - generic [ref=f2e9]:
+      - img [ref=f2e11] [cursor=pointer]
+      - heading "Sign in" [level=1] [ref=f2e27]
+      - generic [ref=f2e28]: Sign in to your Assetron account.
+    - generic [ref=f2e29]:
+      - generic [ref=f2e30]:
+        - generic [ref=f2e31]: Work email
+        - generic [ref=f2e33]:
+          - textbox "Work email" [disabled] [ref=f2e34]: yogirajsinh.gohil+assetrondev@ajmerainfotech.com
+          - group [aria-hidden]
+      - button "Continue" [disabled] [ref=f2e37]
+    - generic [ref=f2e39]:
+      - paragraph [ref=f2e40]:
+        - text: By continuing, you agree to Assetron's
+        - link "Terms of Service":
+          - /url: https://assetron.ai/terms-of-service
+        - text: and acknowledge the
+        - link "Privacy Policy":
+          - /url: https://assetron.ai/privacy
+        - text: .
+      - generic [ref=f2e43]:
+        - text: Don't have an account?
+        - button "Sign up" [disabled] [ref=f2e44]
+  - generic [ref=f2e47]:
+    - generic [ref=f2e48]: ©2026 Assetron LLC. All rights reserved.
+    - generic [ref=f2e49]:
+      - link "Terms of Service" [ref=f2e50] [cursor=pointer]:
+        - /url: https://assetron.ai/terms-of-service
+      - generic [aria-hidden] [ref=f2e52]: "|"
+      - link "Privacy Policy" [ref=f2e53] [cursor=pointer]:
+        - /url: https://assetron.ai/privacy
+      - generic [aria-hidden] [ref=f2e55]: "|"
+      - link "Contact Us" [ref=f2e56] [cursor=pointer]:
+        - /url: https://assetron.ai/contact-us

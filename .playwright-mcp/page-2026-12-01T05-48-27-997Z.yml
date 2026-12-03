@@ -1,0 +1,284 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e12]:
+    - generic [ref=f12e14]:
+      - button "Assetron home" [ref=f12e16] [cursor=pointer]
+      - button "Asset Management" [ref=f12e26] [cursor=pointer]
+      - button "Service Management" [pressed] [ref=f12e27] [cursor=pointer]
+      - button "Space Management" [ref=f12e28] [cursor=pointer]
+      - button "Downloads" [ref=f12e30] [cursor=pointer]
+    - generic [ref=f12e32]:
+      - generic [ref=f12e33]: SERVICE MANAGEMENT
+      - generic [ref=f12e35]:
+        - generic [ref=f12e38]:
+          - combobox [ref=f12e39] [cursor=pointer]:
+            - generic [ref=f12e40]:
+              - generic "Space Support" [ref=f12e41]
+              - generic "Arrow Down" [ref=f12e42]
+          - textbox [aria-hidden]
+          - group [aria-hidden]
+        - generic [ref=f12e45]:
+          - generic [ref=f12e46]: Space Support
+          - list [ref=f12e49]:
+            - button "All requests" [ref=f12e50] [cursor=pointer]
+            - button "Assigned to me" [ref=f12e58] [cursor=pointer]
+    - main [ref=f12e67]:
+      - generic [ref=f12e68]:
+        - button "Hide sidebar" [ref=f12e69] [cursor=pointer]
+        - generic [ref=f12e72]:
+          - generic [ref=f12e75]:
+            - textbox "Search" [ref=f12e79]
+            - group [aria-hidden]
+          - button "Raise a request" [ref=f12e81] [cursor=pointer]
+        - generic [ref=f12e84]:
+          - button "Ask REVA" [ref=f12e86] [cursor=pointer]
+          - generic [ref=f12e95]:
+            - generic [ref=f12e96] [cursor=pointer]
+            - generic [ref=f12e100]:
+              - button "Notifications, 3 unread" [ref=f12e101] [cursor=pointer]
+              - generic [aria-hidden] [ref=f12e104]: "3"
+            - generic [ref=f12e105] [cursor=pointer]
+          - button "Select language" [ref=f12e109] [cursor=pointer]:
+            - generic [ref=f12e110]: en
+          - generic [ref=f12e111]:
+            - combobox "Without label" [ref=f12e112] [cursor=pointer]:
+              - generic [ref=f12e113]:
+                - generic [ref=f12e114]: Blue Sky One
+                - generic "Arrow Down" [ref=f12e115]
+            - textbox [aria-hidden]: 01a1f29e-c538-7708-b4a5-38a2a577ac8e
+            - group [aria-hidden]
+          - button "YG" [ref=f12e119] [cursor=pointer]:
+            - generic "Yogirajsinh Gohil yogirajsinh.gohil+assetrondev@ajmerainfotech.com" [ref=f12e120]: YG
+      - generic [ref=f12e123]:
+        - generic [ref=f12e124]:
+          - generic [ref=f12e125]:
+            - heading "Home" [level=2] [ref=f12e127]
+            - generic [ref=f12e130]:
+              - button "Create request" [ref=f12e131] [cursor=pointer]
+              - button "More ways to create a request" [ref=f12e135] [cursor=pointer]
+          - tablist "Dashboard view" [ref=f12e138]:
+            - tab "Team view" [selected] [ref=f12e139] [cursor=pointer]
+            - button "View options" [ref=f12e145] [cursor=pointer]
+            - tab "YG My view" [ref=f12e150] [cursor=pointer]:
+              - generic [ref=f12e151]: YG
+              - generic [ref=f12e152]: My view
+            - button "View options" [ref=f12e154] [cursor=pointer]
+            - tab "Untitled 1" [ref=f12e159] [cursor=pointer]
+            - button "View options" [ref=f12e165] [cursor=pointer]
+            - tab "Untitled 2" [ref=f12e170] [cursor=pointer]
+            - button "View options" [ref=f12e176] [cursor=pointer]
+            - tab "Untitled 3" [ref=f12e181] [cursor=pointer]
+            - button "View options" [ref=f12e187] [cursor=pointer]
+            - tab "Create view" [ref=f12e192] [cursor=pointer]
+        - generic [ref=f12e197]:
+          - generic [ref=f12e198]: All teams have access
+          - button "Refresh" [ref=f12e204] [cursor=pointer]
+        - generic [ref=f12e208]:
+          - generic [ref=f12e213]:
+            - generic [ref=f12e222]:
+              - generic [ref=f12e223]: Unassigned
+              - generic [ref=f12e225]: "0"
+            - generic [ref=f12e231]:
+              - generic [ref=f12e232]: To do
+              - generic [ref=f12e234]: "0"
+            - generic [ref=f12e241]:
+              - generic [ref=f12e242]: In progress
+              - generic [ref=f12e244]: "0"
+            - generic [ref=f12e250]:
+              - generic [ref=f12e251]: Due
+              - generic [ref=f12e253]: "0"
+            - generic [ref=f12e259]:
+              - generic [ref=f12e260]: Blocked
+              - generic [ref=f12e262]: "0"
+            - generic [ref=f12e268]:
+              - generic [ref=f12e269]: Recovery risk
+              - generic [ref=f12e271]: "0"
+          - generic [ref=f12e276]:
+            - generic [ref=f12e280]: No lifecycle events
+            - generic [ref=f12e281]: Joining and leaving users will appear here.
+          - generic [ref=f12e283]:
+            - heading "Check availability" [level=4] [ref=f12e293]
+            - generic [ref=f12e295]:
+              - generic [ref=f12e299]:
+                - searchbox "Search hardware, accessories, licenses…" [ref=f12e303]
+                - group [aria-hidden]
+              - generic [ref=f12e304]:
+                - text: Popular searches
+                - generic [ref=f12e305]:
+                  - button "MacBook Pro 14\"" [ref=f12e306] [cursor=pointer]
+                  - button "Dell Monitor 24\"" [ref=f12e308] [cursor=pointer]
+                  - button "GitHub Copilot" [ref=f12e310] [cursor=pointer]
+                  - button "iPhone 14" [ref=f12e312] [cursor=pointer]
+                  - button "Docking Station" [ref=f12e314] [cursor=pointer]
+                  - button "Adobe Acrobat Pro" [ref=f12e316] [cursor=pointer]
+          - generic [ref=f12e319]:
+            - generic [ref=f12e320]:
+              - heading "Quick actions" [level=4] [ref=f12e322]
+              - button "↻" [ref=f12e324] [cursor=pointer]
+            - generic [ref=f12e328]:
+              - button "New onboarding" [ref=f12e329] [cursor=pointer]
+              - button "New offboarding" [ref=f12e337] [cursor=pointer]
+              - button "Report issue" [ref=f12e345] [cursor=pointer]
+              - button "Check out" [ref=f12e352] [cursor=pointer]
+              - button "Check in" [ref=f12e361] [cursor=pointer]
+          - generic [ref=f12e375]:
+            - generic [ref=f12e376]:
+              - heading "Fulfillment pipeline" [level=3] [ref=f12e384]
+              - button "View all" [ref=f12e386] [cursor=pointer]
+            - generic [ref=f12e389]:
+              - 'generic "To do: 0" [ref=f12e390]':
+                - generic [ref=f12e391]: "0"
+                - generic [ref=f12e396]: To do
+              - 'generic "In progress: 0" [ref=f12e401]':
+                - generic [ref=f12e402]: "0"
+                - generic [ref=f12e407]: In progress
+              - 'generic "Done: 0" [ref=f12e412]':
+                - generic [ref=f12e413]: "0"
+                - generic [ref=f12e418]: Done
+            - generic [ref=f12e420]:
+              - generic [ref=f12e421]:
+                - generic [ref=f12e423]: "0"
+                - generic [ref=f12e424]: Blocked
+              - generic [ref=f12e425]:
+                - generic [ref=f12e427]: "0"
+                - generic [ref=f12e428]: Overdue
+          - generic [ref=f12e433]:
+            - generic [ref=f12e434]:
+              - heading "Recovery / custody pipeline" [level=3] [ref=f12e440]
+              - button "View all" [ref=f12e442] [cursor=pointer]
+            - generic [ref=f12e445]:
+              - 'generic "To do: 0" [ref=f12e446]':
+                - generic [ref=f12e447]: "0"
+                - generic [ref=f12e452]: To do
+              - 'generic "In progress: 0" [ref=f12e457]':
+                - generic [ref=f12e458]: "0"
+                - generic [ref=f12e463]: In progress
+              - 'generic "Done: 0" [ref=f12e468]':
+                - generic [ref=f12e469]: "0"
+                - generic [ref=f12e474]: Done
+            - generic [ref=f12e476]:
+              - generic [ref=f12e477]:
+                - generic [ref=f12e479]: "0"
+                - generic [ref=f12e480]: Blocked
+              - generic [ref=f12e481]:
+                - generic [ref=f12e483]: "0"
+                - generic [ref=f12e484]: Overdue
+              - generic [ref=f12e485]:
+                - generic [ref=f12e487]: "0"
+                - generic [ref=f12e488]: Missing / stolen
+          - generic [ref=f12e493]:
+            - generic [ref=f12e494]:
+              - heading "Recent" [level=3] [ref=f12e495]
+              - button "View all" [ref=f12e496] [cursor=pointer]
+            - generic [ref=f12e499]:
+              - generic [ref=f12e500]:
+                - button "All work items" [ref=f12e501] [cursor=pointer]
+                - button "Pin" [ref=f12e505] [cursor=pointer]
+              - generic [ref=f12e508]:
+                - button "My work items" [ref=f12e509] [cursor=pointer]
+                - button "Pin" [ref=f12e513] [cursor=pointer]
+          - generic [ref=f12e520]:
+            - generic [ref=f12e521]:
+              - heading "Procurement pipeline" [level=3] [ref=f12e528]
+              - button "View all" [ref=f12e530] [cursor=pointer]
+            - generic [ref=f12e533]:
+              - 'generic "To do: 0" [ref=f12e534]':
+                - generic [ref=f12e535]: "0"
+                - generic [ref=f12e540]: To do
+              - 'generic "In progress: 0" [ref=f12e545]':
+                - generic [ref=f12e546]: "0"
+                - generic [ref=f12e551]: In progress
+              - 'generic "Done: 0" [ref=f12e556]':
+                - generic [ref=f12e557]: "0"
+                - generic [ref=f12e562]: Done
+            - generic [ref=f12e564]:
+              - generic [ref=f12e565]:
+                - generic [ref=f12e567]: "0"
+                - generic [ref=f12e568]: Blocked
+              - generic [ref=f12e569]:
+                - generic [ref=f12e571]: "0"
+                - generic [ref=f12e572]: Overdue
+          - generic [ref=f12e577]:
+            - generic [ref=f12e578]:
+              - heading "Repair pipeline" [level=3] [ref=f12e583]
+              - button "View all" [ref=f12e585] [cursor=pointer]
+            - generic [ref=f12e588]:
+              - 'generic "To do: 0" [ref=f12e589]':
+                - generic [ref=f12e590]: "0"
+                - generic [ref=f12e595]: To do
+              - 'generic "In progress: 0" [ref=f12e600]':
+                - generic [ref=f12e601]: "0"
+                - generic [ref=f12e606]: In progress
+              - 'generic "Done: 0" [ref=f12e611]':
+                - generic [ref=f12e612]: "0"
+                - generic [ref=f12e617]: Done
+            - generic [ref=f12e619]:
+              - generic [ref=f12e620]:
+                - generic [ref=f12e622]: "0"
+                - generic [ref=f12e623]: Blocked
+              - generic [ref=f12e624]:
+                - generic [ref=f12e626]: "0"
+                - generic [ref=f12e627]: Overdue
+          - generic [ref=f12e632]:
+            - generic [ref=f12e633]:
+              - heading "Needs attention" [level=3] [ref=f12e634]
+              - button "View all" [ref=f12e635] [cursor=pointer]
+            - generic [ref=f12e638]:
+              - generic [ref=f12e643]: You're all caught up
+              - generic [ref=f12e644]: No open alerts across warranties, stock, licenses, or returns.
+          - generic [ref=f12e646]:
+            - generic [ref=f12e647]:
+              - heading "Recent activity" [level=4] [ref=f12e649]
+              - button "View all" [ref=f12e651] [cursor=pointer]
+            - generic [ref=f12e654]: No activity yet.
+          - generic [ref=f12e661]:
+            - generic [ref=f12e662]:
+              - heading "All active work" [level=3] [ref=f12e663]
+              - button "View all" [ref=f12e664] [cursor=pointer]
+            - generic [ref=f12e667]:
+              - generic [ref=f12e673]: No open work
+              - generic [ref=f12e674]: Requests, repairs and returns will appear here.
+  - complementary "Live chat widget"
+  - complementary:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Welcome to Assetron Support
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Company logo":
+                            - img "logo"
+                      - generic:
+                        - button "Accessibility"
+                        - generic:
+                          - generic:
+                            - button "Modules Menu"
+                        - button "close asap"
+                    - generic:
+                      - generic:
+                        - heading "Hi there!" [level=2]
+                        - generic:
+                          - paragraph: How can we help? We're here for you!
+                  - generic:
+                    - generic:
+                      - generic:
+                        - list:
+                          - listitem:
+                            - generic "Knowledge Base":
+                              - generic:
+                                - heading "Knowledge Base" [level=4]
+                                - paragraph: Explore helpful resources to find answers to your questions.
+                              - generic:
+                                - button "View Articles"
+                          - listitem:
+                            - generic "Tickets":
+                              - generic:
+                                - heading "Tickets" [level=4]
+                                - paragraph: Need help? Reach out to our support team by submitting a ticket.
+                              - generic:
+                                - button "Submit Ticket"
